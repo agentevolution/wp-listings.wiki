@@ -18,12 +18,14 @@ Description: Give it a description to help identify
 
 Its possible to remove the default property status terms by using a filter in your theme or custom plugins. Here is an example for the status terms:
 
-`/* Remove Default Status Terms from WP Listings */
+```
+/* Remove Default Status Terms from WP Listings */
 add_filter( 'wp_listings_default_status_terms', 'custom_default_status_terms' );
 function custom_default_status_terms() {
   $status_terms = array();
   return $status_terms;
-}`
+}
+```
 
 Here is an example for the property terms:
 
