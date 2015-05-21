@@ -1,5 +1,4 @@
 # WP Listings
----
 
 WP Listings uses custom post types, taxonomies, templates, and widgets to create a listing management system for WordPress. It includes custom templates and widgets for front end display.
 
