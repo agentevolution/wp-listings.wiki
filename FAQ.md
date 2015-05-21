@@ -47,10 +47,14 @@ function custom_default_property_type_terms() {
 3. Now you can use the JSON API provided by WordPress.com to list properties. 
 
 Example to list all Listings:
-`https://public-api.wordpress.com/rest/v1.1/sites/$SITENAME/posts/?type=listing`
+```
+https://public-api.wordpress.com/rest/v1.1/sites/$SITENAME/posts/?type=listing
+```
 
 Example on how to get all Listings with 5 Bathrooms:
-`https://public-api.wordpress.com/rest/v1.1/sites/$SITENAME/posts/?type=listing&meta_key=_listing_bathrooms&meta_value=5`
+```
+https://public-api.wordpress.com/rest/v1.1/sites/$SITENAME/posts/?type=listing&meta_key=_listing_bathrooms&meta_value=5
+```
 
 The API is very powerful, and allows you to use listings with other websites/services. For more information on the API please visit their [API Documentation](https://developer.wordpress.com/docs/api/) page.
 
