@@ -27,12 +27,14 @@ function custom_default_status_terms() {
 
 Here is an example for the property terms:
 
-`/* Remove Default Property Terms from WP Listings */
+```
+/* Remove Default Property Terms from WP Listings */
 add_filter( 'wp_listings_default_property_type_terms', 'custom_default_property_type_terms' );
 function custom_default_property_type_terms() {
   $property_type_terms = array();
   return $property_type_terms;
-}`
+}
+```
 
 = How can I get a list of listings using the WordPress JSON API? =
 
