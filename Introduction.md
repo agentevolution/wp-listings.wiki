@@ -1,5 +1,3 @@
-# WP Listings
-
 WP Listings uses custom post types, taxonomies, templates, and widgets to create a listing management system for WordPress. It includes custom templates and widgets for front end display.
 
 View a demo of the plugin in action: [WP Listings demo](http://demo.wp-listings.com/)
@@ -48,5 +46,3 @@ Single listings include a contact form for visitors to inquire about a property,
 Allows for any number of custom single listing templates to be created and displayed on a per listing basis.
 
 Premium Single Listing Templates available at [agentevolution.com](http://www.agentevolution.com/product-category/listing-templates/).
-
-Feel free to contribute to this project on [Github](https://github.com/agentevolution/wp-listings).
