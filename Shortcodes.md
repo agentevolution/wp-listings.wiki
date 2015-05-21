@@ -1,1 +1,4 @@
-# WP-Listing Shortcodes
+### Shortcode
+```
+[listings]
+```
