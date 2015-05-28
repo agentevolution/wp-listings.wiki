@@ -16,25 +16,26 @@ If you’re using the AgentPress listings plugin, we’ve made it easy to switch
 
 Custom data fields include:
 
-Price
-Address
-MLS Number
-Year Built
-Floors
-Square Feet
-Lot Square Feet
-Bedrooms
-Bathrooms
-Pool
-Open House date and time
-Photo gallery
-Video or virtual tour
-Map
-Home Summary
-Kitchen Summary
-Living Room
-Master Suite
-School and Neighborhood Info
+* Price
+* Address
+* MLS Number
+* Year Built
+* Floors
+* Square Feet
+* Lot Square Feet
+* Bedrooms
+* Bathrooms
+* Pool
+* Open House date and time
+* Photo gallery
+* Video or virtual tour
+* Map
+* Home Summary
+* Kitchen Summary
+* Living Room
+* Master Suite
+* School and Neighborhood Info
+
 Single listings display the custom data automatically with no need to insert shortcodes to display listing data. If it’s entered, it display on the page.
 
 Integrates with the Genesis Agent Profiles plugin to display the listing agent(s).
