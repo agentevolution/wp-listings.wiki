@@ -6,7 +6,7 @@
 5. Use one of the selected properties or ADD NEW PROPERTY TYPE
 6. Click Add new Property Type
 7. Once clicked you should see this (below)
-  1. ￼
+  1. ￼https://www.evernote.com/shard/s602/sh/ddfa305f-a589-46ff-90f0-cecddc4b6a22/ccc776d9db70cb27/res/554b7670-afa7-4435-a6ec-ff5f2beca514/skitch.png?resizeSmall&width=832 
 8. Fill out details, click Add New Property Type.
 9. Will be added to box above, as new Property Type.
 10. Add as many as needed.
