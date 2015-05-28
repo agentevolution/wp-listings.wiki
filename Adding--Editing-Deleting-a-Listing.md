@@ -1,6 +1,6 @@
 	
 ### ADDING
-1.On left hand side - click Listings tab
+1. On left hand side - click Listings tab
 2. At top of page, click tab Add New. Also located on right sidebar
 3. Fill out appropriate information. Then click - Save Draft - Preview OR Publish right away (usually on right side of edit listing page)
 
