@@ -15,5 +15,5 @@
 
 1. Open edit listing page for page you wish to delete.
   - (to get to edit page look at directions above) 
-2.When on listing edit page, and looking the listing you wish to delete. On right hand side, in publishing box there should be option. Move to Trash, click.
+2. When on listing edit page, and looking the listing you wish to delete. On right hand side, in publishing box there should be option. Move to Trash, click.
 3. Moving to trash does not completely delete it.
