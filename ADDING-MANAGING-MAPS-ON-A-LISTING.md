@@ -17,8 +17,8 @@
 4. Select Share and embed map. 
 5. Select the Embed map tab and copy the code from the box. The code begins with <iframe.
 6. Posting code
-  a) Post code in this box￼
-  b) Post - In your edit or create listing page. Open Text Editor and paste code directly into your page or post. 
+  -- Post code in this box￼
+  -- Post - In your edit or create listing page. Open Text Editor and paste code directly into your page or post. 
 
 
 
