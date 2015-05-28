@@ -1,0 +1,21 @@
+### How to Add a Property Type
+1. Click on Listings on left hand side (Plugin)
+2. Scroll through properties on right side you’ll see Tags column. 
+3. Click on edit property. Or click top if wanted to create new listing.
+4. On right hand side of edit or create listing page there is box for Property Types.
+5. Use one of the selected properties or ADD NEW PROPERTY TYPE
+6. Click Add new Property Type
+7. Once clicked you should see this (below)
+  1. ￼
+8. Fill out details, click Add New Property Type.
+9. Will be added to box above, as new Property Type.
+10. Add as many as needed.
+ 
+###How to Delete a Property Type
+1. On Listing tab on left hand side, click Property Types
+2. At Property Types edit page, on right hand side where Property Types are shown, there is option at top saying “Bulk Actions” - Click this.
+3. Switch to Delete
+4. Click Apply
+5. Screen should look like this
+		￼
+###How to view properties specific to that type via WordPress Admin Panel
