@@ -6,11 +6,11 @@ You can use the taxonomy creation tool to create your own way of classifying lis
 
 Default taxonomies (and terms):
 
-Status (Active, Sold, Pending, For Rent, Reduced, New)
-Property Types (Residential, Condo, Townhome, Commercial)
-Location
-Features
-Also includes a Featured Listings widget to display listings in any taxonomy (Property type, Status, Location, etc.) and display them in a custom number of columns. Plus, a Search widget to allow visitors to search your listings by taxonomy.
+* Status (Active, Sold, Pending, For Rent, Reduced, New)
+* Property Types (Residential, Condo, Townhome, Commercial)
+* Location
+* Features
+* Also includes a Featured Listings widget to display listings in any taxonomy (Property type, Status, Location, etc.) and display them in a custom number of columns. Plus, a Search widget to allow visitors to search your listings by taxonomy.
 
 If you’re using the AgentPress listings plugin, we’ve made it easy to switch to WP Listings. The plugin uses the same post type name and data fields (plus several more) so all your entered listing data will remain in place.
 
