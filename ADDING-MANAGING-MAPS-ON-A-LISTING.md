@@ -20,8 +20,5 @@
   1. Post code in this box￼
   2. Post - In your edit or create listing page. Open Text Editor and paste code directly into your page or post. 
 
-first header | second header
- ----------      -----------
-content cell  1   |      content cell 3
-content cell  2   |      content cell 4
+
 
