@@ -12,6 +12,7 @@
 10. Add as many as needed.
  
 ### How to Delete a Property Type
+
 1. On Listing tab on left hand side, click Property Types
 2. At Property Types edit page, on right hand side where Property Types are shown, there is option at top saying “Bulk Actions” - Click this.
 3. Switch to Delete
