@@ -1,7 +1,16 @@
 
 ## Create and Insert a Gallery
 
+
 ## Add a Featured Image
+Instructions on setting a Featured Image
+1.On edit, or create new listing page locate Featured Image on right hand side.
+2.Click Set featured Image
+3.Screen prompts you to drop file in area or select file of image you want to upload. Choose option, get picture.
+4.Once file successfully is uploaded you will have option on right.
+5.Fill out Title, and Alt Text that is relevant to image. 
+6.Additional option to fill in is up to user. 
+7.When finished, click Set featured image.
 
 ## Update or Change a Featured Image
 
