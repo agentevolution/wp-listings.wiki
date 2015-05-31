@@ -15,6 +15,7 @@
 
 1. On Listing tab on left hand side, **click Property Types**
 2. At Property Types edit page, on right hand side where Property Types are shown, there is option at top saying **“Bulk Actions”** - **Click this** ,  **Switch to Delete**
+  1. [Switch to Delete](https://www.evernote.com/l/Alr1AwbeHPJHFYvrKl3i27ZNQ2scxGEJusI)
 4. Click Apply
 5. Screen should look like this
   1. ![Deleting Property Type](https://www.evernote.com/shard/s602/sh/3d1058f0-a3a7-4bb0-ad89-89a362cc50f7/29a44033904b6a8b/res/33c5c8fc-53e8-4994-8831-623a49367ec5/skitch.png?resizeSmall&width=832)
