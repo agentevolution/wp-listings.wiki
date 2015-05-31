@@ -19,7 +19,7 @@
   1. [Switch to Delete](https://www.evernote.com/shard/s602/sh/f50306de-1cf2-4715-8beb-2a5de2dbb64d/436b1cc46109bac2/res/8adafbd5-7f23-4043-afdd-b8eef800bebd/skitch.png?resizeSmall&width=832)
 4. Click Apply
 5. Screen should look like this
-  1. ![Deleting Property Type](https://www.evernote.com/shard/s602/sh/3d1058f0-a3a7-4bb0-ad89-89a362cc50f7/29a44033904b6a8b/res/33c5c8fc-53e8-4994-8831-623a49367ec5/skitch.png?resizeSmall&width=832)
+  1. ![Deleting Property Type](https://www.evernote.com/shard/s602/sh/87141a18-a1fa-4aad-a7db-da735c57895c/d9211fe29943238b/res/8ebef204-49b5-4df2-b128-5c634b8467e0/skitch.png?resizeSmall&width=832)
 
 
 		
