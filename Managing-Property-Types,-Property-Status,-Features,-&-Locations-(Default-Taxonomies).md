@@ -1,4 +1,5 @@
 ### How to Add a Property Type
+
 1. **Click** on **Listings** on left hand side (Plugin)
 2. Scroll through properties on right side you’ll see Tags column. 
 3. **Click** on **edit property**. Or **click** top if wanted to **create new listing**.
@@ -15,7 +16,7 @@
 
 1. On Listing tab on left hand side, **click Property Types**
 2. At Property Types edit page, on right hand side where Property Types are shown, there is option at top saying **“Bulk Actions”** - **Click this** ,  **Switch to Delete**
-  1. [Switch to Delete](https://www.evernote.com/l/Alr1AwbeHPJHFYvrKl3i27ZNQ2scxGEJusI)
+  1. [Switch to Delete](https://www.evernote.com/shard/s602/sh/f50306de-1cf2-4715-8beb-2a5de2dbb64d/436b1cc46109bac2/res/8adafbd5-7f23-4043-afdd-b8eef800bebd/skitch.png?resizeSmall&width=832)
 4. Click Apply
 5. Screen should look like this
   1. ![Deleting Property Type](https://www.evernote.com/shard/s602/sh/3d1058f0-a3a7-4bb0-ad89-89a362cc50f7/29a44033904b6a8b/res/33c5c8fc-53e8-4994-8831-623a49367ec5/skitch.png?resizeSmall&width=832)
