@@ -25,5 +25,8 @@
 ￼
 ### How to view properties specific to that type via WordPress Admin Panel
 
-1. kkk
-2. kkk
+1. One way to do this is via Property type tab. This tab is connecting to Property/Listing Tab on left hand side.
+2. Once on Propery Types Admin Edit page, look towards right.
+  1. ![Property Types Admin Edit Page](https://www.evernote.com/shard/s602/sh/7f080396-5fc2-4ddf-a627-a09c3e96dfcc/03df82eba029efdc/res/3febe40b-f73f-431f-8e75-d1b88f46bb99/skitch.png?resizeSmall&width=832)
+3. Now click on count based off of what Property Type you are searching for. For Example - 24h On-Site Security
+  1. ![Click Count Number] (https://www.evernote.com/shard/s602/sh/61808049-00b2-422b-9324-cb19644c246f/1f84e37e5cefce46/res/c918c10f-1923-4779-ba32-38b42efd4d2e/skitch.png?resizeSmall&width=832)
