@@ -6,7 +6,7 @@
 3. On left hand side there should be a Create Gallery Tab, Click.
 4. Under title at top Create Gallery, choose to select images from Media Library or Click tab Upload Files.
 5. Below these option, if user is having trouble locating right images, select box below tabs, and choose Uploaded to this Post. 
-  1. ![Create Gallery Window] (https://www.evernote.com/shard/s602/sh/562403ce-b515-40b3-804c-2ce6f6ccaf85/caf5da9023494356/res/2b87bc94-87e7-48fe-8e12-31990e630e41/skitch.png?resizeSmall&width=832)
+  1. [Create Gallery Window] (https://www.evernote.com/shard/s602/sh/562403ce-b515-40b3-804c-2ce6f6ccaf85/caf5da9023494356/res/2b87bc94-87e7-48fe-8e12-31990e630e41/skitch.png?resizeSmall&width=832)
   2. Click tab Uploaded to this Post
     1. ![Upload to this Post] (https://www.evernote.com/shard/s602/sh/c4c80953-8a2d-405e-b158-18c67df3e05d/feb3320cbfa63ca4/res/07d04820-d7cb-4e96-90ff-15236baadeb8/skitch.png?resizeSmall&width=832)
 
