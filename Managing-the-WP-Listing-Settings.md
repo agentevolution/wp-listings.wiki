@@ -56,6 +56,10 @@ To Reorder taxonomies for User created Taxonomies click Reorder Taxonomies(below
 
 ![Reorder Taxonomies](https://www.evernote.com/shard/s602/sh/d32eac84-42e9-470d-9ae9-a06d004b6b63/3ac4e326498775d9/res/ab5f7185-3501-40f6-9d20-37d429ca495a/skitch.png?resizeSmall&width=832)
 
+Page should look like this if you created two taxonomies title Building A, Apartment As
+![Reorder Taxonomies](https://www.evernote.com/l/Alr2pwLcNCJK8KaMb8V300bASLbEUL6Wc5o)
+
+
 
 
 
