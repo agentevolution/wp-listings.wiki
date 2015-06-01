@@ -46,11 +46,12 @@
 ###Changing Default Image Templates 
 
 1. There are default Options for Image sizes set on Wordpress. 
-2. Such as Thumbnail size, Default Medium size, Default Large size, and if you would like to organize your photos based off of month, year.
-3. To get to these settings on left hand side of WordPress Admin page, click Settings-Media.
+2. You have the option to change the default thumbnail size, medium size, large size, and you also have the option to organize your photos based off of the month and year. 
+3. To get to these settings on left hand side of WordPress Admin page, click Settings - Media.
+  1. ![Setting](https://www.evernote.com/shard/s602/sh/c47e1261-049e-4a2d-9d33-20eb96e66d23/2e558fcec43b65a2/res/d0c17fab-7df2-4e15-8814-8065b0c5e0af/skitch.png?resizeSmall&width=832)
+  2. ![Setting - Media](https://www.evernote.com/shard/s602/sh/c02f5012-b89e-462a-ad86-e01a553cf9e7/a77e5895333326fc/res/fcb0bb72-afd8-4b8b-b0b4-a12fda228671/skitch.png?resizeSmall&width=832)
 4. Page should look like this.
   1. ![Media Settings](https://www.evernote.com/shard/s602/sh/0d115a08-532b-42fd-8e89-7b7808d36bd5/bd5b6c681ff20a3d/res/39b373c3-a20b-4aeb-9814-9194f3de9eca/skitch.png?resizeSmall&width=832)
-
 
 
 
