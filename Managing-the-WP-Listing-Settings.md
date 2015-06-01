@@ -50,8 +50,15 @@ Here you will go through each section one by one, and input the information into
 
 ####After finished click Add New Taxonomy
 
+##Reordering Taxonomies 
+
+To Reorder taxonomies for User created Taxonomies click Reorder Taxonomies(below) from admin sidebar under Listings.
+
+![Reorder Taxonomies](https://www.evernote.com/shard/s602/sh/d32eac84-42e9-470d-9ae9-a06d004b6b63/3ac4e326498775d9/res/ab5f7185-3501-40f6-9d20-37d429ca495a/skitch.png?resizeSmall&width=832)
+
+
+
 
   
-
 
 
