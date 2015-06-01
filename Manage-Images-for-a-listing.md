@@ -30,16 +30,23 @@
 6. **Click** on the **"Set featured image"** button
 7. Now **click** on **"Update"** for the listings to save all your changes.
 
-## Bonus: Tips for good image ratio(s) & size for default Templates
-1. 
+## Bonus: Tips for good image ratio & sizes for default Templates
 
-###Option to Change 
+###Tips For Good Image Ratios
+1. Depending on where you want to place you image their are generally common Aspect ratios to use.
+2. For example, if you know you will be using a header image, a certain size image could work best for you website.
+3. Some default image sized 
+  1. The two most default aspect ratios are 4:3, and 3:2. 1:1 photos (squares, and 16:9 ("widescreen") images are also common.
+  
+
+###Changing Default Image Templates 
+
 1. There are default Options for Image sizes set on Wordpress. 
 2. Such as Thumbnail size, Default Medium size, Default Large size, and if you would like to organize your photos based off of month, year.
 3. To get to these settings on left hand side of WordPress Admin page, click Settings-Media.
 4. Page should look like this.
   1. ![Media Settings](https://www.evernote.com/shard/s602/sh/0d115a08-532b-42fd-8e89-7b7808d36bd5/bd5b6c681ff20a3d/res/39b373c3-a20b-4aeb-9814-9194f3de9eca/skitch.png?resizeSmall&width=832)
-5. 
+
 
 
 
