@@ -32,6 +32,11 @@ As mentioned earlier WordPress creates archive pages. On a archive page it will 
 
 ####When Finished select save.
 
+##Registering Taxonomies 
+
+To register a taxonomy to add to your WP Listing click this box (below)
+
+![Registering Taxonomies](https://www.evernote.com/shard/s602/sh/0f3ea0ca-c211-474e-8b2d-bc20cda4e5e2/7cea1aeab499cfa9/res/86a81b55-2efd-418f-ab0a-2cbe06ddde12/skitch.png?resizeSmall&width=832)
   
 
 
