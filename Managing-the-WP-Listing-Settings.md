@@ -4,11 +4,13 @@ Before getting to the WP Listing Settings let's explain some stuff first.
 
 Wordpress by default creates archive pages. A archive page is a page showing all the tags and labels you assigned to that particular archive. For example Locations are a particular tag you can use as data for your property. So if you have properties located in San Diego. As long as all San Diego properties are tags as San Diego properties, there will be a archive page for listing in San Diego.
 
-To add new options for listing, we call this Registering Taxonomies. This is essentially telling Wordpress to create new archive pages for what ever Taxonomies needed. For Example if you had a building, lets call this building A. In building A you have several properties. It might be a good idea to create a taxonomy to buildings, and then organize it by building A, building B, building etc..  
+To add new options for listing, we call this Registering Taxonomies. This is essentially telling Wordpress to create new archive pages for what ever Taxonomies needed. For Example if you had a building, lets call this building A. In building A you have several properties, you can create a taxonomy for buildings then organize by which building they are. For example you would have the taxonomy buildings, and then organize them by building 1, building 2, building 3, etc. And whichever property is listing under building 1 will have its own archive page.
 
-Now that these principles were explained it might be easier to go from here to setting.
+Hopefully this helps. Here's a link to get a betting understanding if this is not clear https://codex.wordpress.org/Taxonomies
 
-By default the archives are as following: Listings, Status, Locations, Property Types, Features.
+Assuming these principles are clear lets talk about the default archives taxonomies that are set up in WP Listings then move on to the actual WP Listing Settings page. 
+
+The default taxonomies having archives are: Listings, Status, Locations, Property Types, Features.
 
 This can be shown on the side bar under Listing in the Admin Panel
 
@@ -50,7 +52,6 @@ Here you will go through each section one by one, and input the information into
 
 
   
-
 
 
 
