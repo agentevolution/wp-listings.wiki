@@ -46,6 +46,8 @@ Here you will go through each section one by one, and input the information into
 
 ![Listing Taxonomies Add New](https://www.evernote.com/shard/s602/sh/cb0ea158-693a-42ca-8456-ee8903c538ff/601d77642b0e38c5/res/68e4946b-de34-4ee2-b256-072ef589d7e8/skitch.png?resizeSmall&width=832)
 
+####After finished click Add New Taxonomy
+
 
   
 
