@@ -30,6 +30,6 @@ Select the Embed map tab and **copy the code from the box.** The code begins wit
 
 Posting code
 
-Post code in this box￼
-    -![Enter Embed Map Code "From Google"](https://www.evernote.com/shard/s602/sh/78f628ff-3e8a-4d7d-a0f5-7970c15c584a/58279e60eb0d7e6f/res/131fad3a-00e5-4d06-a901-e3935879636f/skitch.png?resizeSmall&width=832)
+  Post code in this box￼
+    ![Enter Embed Map Code "From Google"](https://www.evernote.com/shard/s602/sh/78f628ff-3e8a-4d7d-a0f5-7970c15c584a/58279e60eb0d7e6f/res/131fad3a-00e5-4d06-a901-e3935879636f/skitch.png?resizeSmall&width=832)
 
