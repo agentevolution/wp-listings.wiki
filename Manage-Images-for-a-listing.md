@@ -42,6 +42,9 @@
   Look at this image, and how the most common 4:3, and 16:9 aspect ratio compare.
       ![4:3 VS 16:9 Aspect Ratio Size](https://www.evernote.com/shard/s602/sh/88bc7c8c-8e11-47c0-8c50-c3ea4d5fc99a/7e50633ef4a2f623/res/20885612-557d-489b-8732-9817bc5291da/skitch.png?resizeSmall&width=832)
 
+  2. Below are some addition option so we can see how different aspect ratios compare. Note that if your desire is to create a box like image, your best bet would be to use a 1:1 aspect ratio. However, if you want a bigger image, simply use a 1:1 ratio as a reference and change it to something like 10:10.
+  1. ![Various Aspect Ratios](https://www.evernote.com/shard/s602/sh/c4d7e770-38b8-4c1a-a988-b6dd07886361/ec7f6a14bc471313/res/d0c24ebb-74a5-457b-85a3-4e8335a21fd3/skitch.png?resizeSmall&width=832)
+
 ###Tips for Good Pixels
 
 1. 
