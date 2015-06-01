@@ -18,12 +18,18 @@ Scroll up to top, and **click Update Page.**
 
 ###Example using shortcode provided by Jetpack
 
-1. Visit Google Maps - https://www.google.com/maps
-2. **Type, or paste** address - **Click** search button
-3. After map is loaded, **click on Gear Icon** that is located in the lower right corner of browser window.
-4. Select **Share and embed map.** 
-5. Select the Embed map tab and **copy the code from the box.** The code begins with **<iframe.**
-6. Posting code
-  1. Post code in this box￼
+Visit Google Maps - https://www.google.com/maps
+
+**Type, or paste** address - **Click** search button
+
+After map is loaded, **click on Gear Icon** that is located in the lower right corner of browser window.
+
+Select **Share and embed map.** 
+
+Select the Embed map tab and **copy the code from the box.** The code begins with **<iframe.**
+
+Posting code
+
+Post code in this box￼
     -![Enter Embed Map Code "From Google"](https://www.evernote.com/shard/s602/sh/78f628ff-3e8a-4d7d-a0f5-7970c15c584a/58279e60eb0d7e6f/res/131fad3a-00e5-4d06-a901-e3935879636f/skitch.png?resizeSmall&width=832)
 
