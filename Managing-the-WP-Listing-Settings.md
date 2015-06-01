@@ -14,7 +14,15 @@ This can be shown on the side bar under Listing in the Admin Panel
 
 ![WP Listing Settings](https://www.evernote.com/shard/s602/sh/6bd4201a-b26a-4ff3-a4f0-04290bbf25dc/61cb27ebc8933708/res/88b9f1b7-eab4-4258-b217-d796c837343f/skitch.png?resizeSmall&width=832)
 
-Two things to point out, Property Types 
+##WP Listing Settings 
+
+1. Under listings on the left sidebar of the Admin Page, Click Settings. Let go one by one through the settings.
+  1. The page should look like this. We will go through each section boxed in red.
+  ![WP Listing Settings](https://www.evernote.com/shard/s602/sh/a087c240-6be5-4405-bdf6-6c7a5d0989a0/0f92c16184eb8b5c/res/109d62a3-d8c8-4f5b-9cff-105ddbf9fb8e/skitch.png?resizeSmall&width=832)
+
+  
+
+
 
 
 
