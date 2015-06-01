@@ -20,11 +20,11 @@ Under listings on the left sidebar of the Admin Page, Click Settings. Let's go o
   1. The page should look like this. We will go through each section boxed in red.
   ![WP Listing Settings](https://www.evernote.com/shard/s602/sh/a087c240-6be5-4405-bdf6-6c7a5d0989a0/0f92c16184eb8b5c/res/109d62a3-d8c8-4f5b-9cff-105ddbf9fb8e/skitch.png?resizeSmall&width=832)
 
-###Include CSS - Here you can choose weather to use css or not. WP Lising has a default main CSS and widget CSS of which you can deactivate simply by checking one or both of these boxes.
+###Include CSS### - Here you can choose weather to use css or not. WP Lising has a default main CSS and widget CSS of which you can deactivate simply by checking one or both of these boxes.
 
-###Default State - 
+###Default State### - 
 
-###Default Number of Posts - As mentioned earlier WordPress creates archive pages. On a archive page it will show all posts. Under this section you can choose how many posts you would like to include in the archive.
+###Default Number of Posts### - As mentioned earlier WordPress creates archive pages. On a archive page it will show all posts. Under this section you can choose how many posts you would like to include in the archive.
 
   
 
