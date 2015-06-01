@@ -37,6 +37,11 @@ As mentioned earlier WordPress creates archive pages. On a archive page it will 
 To register a taxonomy to add to your WP Listing click this box (below)
 
 ![Registering Taxonomies](https://www.evernote.com/shard/s602/sh/0f3ea0ca-c211-474e-8b2d-bc20cda4e5e2/7cea1aeab499cfa9/res/86a81b55-2efd-418f-ab0a-2cbe06ddde12/skitch.png?resizeSmall&width=832)
+
+Page should now look like this (Below)
+
+![Listing Taxonomies](https://www.evernote.com/shard/s602/sh/cb0ea158-693a-42ca-8456-ee8903c538ff/601d77642b0e38c5/res/70d5597e-c320-450f-b79e-76d5ec4f0e4f/skitch.png?resizeSmall&width=832)
+
   
 
 
