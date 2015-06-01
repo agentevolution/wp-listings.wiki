@@ -26,7 +26,11 @@ Under listings on the left sidebar of the Admin Page, Click Settings. Let's go o
 
 Here you can choose weather to use css or not. WP Lising has a default main CSS and widget CSS of which you can deactivate simply by checking one or both of these boxes.
 
-###Default State  
+###Default State 
+
+You can enter a default state that will automatically be output on template pages and widgets that show the state. When you are create a listing and leave the state field empty, the default entered below will be shown. You can override the default on each listing by entering a value into the state field.
+
+
 
 ###Default Number of Posts
 
