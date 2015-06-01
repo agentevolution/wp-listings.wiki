@@ -32,11 +32,18 @@
 
 ## Bonus: Tips for good image ratio & sizes for default Templates
 
-###Tips For Good Image Ratios
-1. Depending on where you want to place you image their are generally common Aspect ratios to use.
-2. For example, if you know you will be using a header image, a certain size image could work best for you website.
-3. Some default image sized 
+-**Intro**: Depending on where you want to place your image, they're generally common aspect ratios, and pixels to use for your image. For example if you are working with a header, post, thumbnail, etc., the image should be set a particular way fitting to the placing and designated area on the page.
+
+###Tips For Good Aspect Ratios
+
+1. Some default image sized 
   1. The two most default aspect ratios are 4:3, and 3:2. 1:1 photos (squares, and 16:9 ("widescreen") images are also common.
+    -Look at this image, and how the most common 4:3, and 16:9 aspect ratio compare.
+      ![4:3 VS 16:9 Aspect Ratio Size](https://www.evernote.com/shard/s602/sh/88bc7c8c-8e11-47c0-8c50-c3ea4d5fc99a/7e50633ef4a2f623/res/20885612-557d-489b-8732-9817bc5291da/skitch.png?resizeSmall&width=832)
+
+###Tips for Good Pixels
+
+1. 
   
 
 ###Changing Default Image Templates 
@@ -46,7 +53,6 @@
 3. To get to these settings on left hand side of WordPress Admin page, click Settings-Media.
 4. Page should look like this.
   1. ![Media Settings](https://www.evernote.com/shard/s602/sh/0d115a08-532b-42fd-8e89-7b7808d36bd5/bd5b6c681ff20a3d/res/39b373c3-a20b-4aeb-9814-9194f3de9eca/skitch.png?resizeSmall&width=832)
-
 
 
 
