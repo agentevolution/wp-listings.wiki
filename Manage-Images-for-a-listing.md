@@ -38,7 +38,8 @@
 
 1. Some default image sized 
   1. The two most default aspect ratios are 4:3, and 3:2. 1:1 photos (squares, and 16:9 ("widescreen") images are also common.
-    -Look at this image, and how the most common 4:3, and 16:9 aspect ratio compare.
+
+  Look at this image, and how the most common 4:3, and 16:9 aspect ratio compare.
       ![4:3 VS 16:9 Aspect Ratio Size](https://www.evernote.com/shard/s602/sh/88bc7c8c-8e11-47c0-8c50-c3ea4d5fc99a/7e50633ef4a2f623/res/20885612-557d-489b-8732-9817bc5291da/skitch.png?resizeSmall&width=832)
 
 ###Tips for Good Pixels
