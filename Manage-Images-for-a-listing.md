@@ -29,3 +29,18 @@
 5. **Click** on the **image** you want to use for your **featured image.** 
 6. **Click** on the **"Set featured image"** button
 7. Now **click** on **"Update"** for the listings to save all your changes.
+
+## Bonus: Tips for good image ratio(s) & size for default Templates
+1. 
+
+###Option to Change 
+1. There are default Options for Image sizes set on Wordpress. 
+2. Such as Thumbnail size, Default Medium size, Default Large size, and if you would like to organize your photos based off of month, year.
+3. To get to these settings on left hand side of WordPress Admin page, click Settings-Media.
+4. Page should look like this.
+  1. ![Media Settings](https://www.evernote.com/shard/s602/sh/0d115a08-532b-42fd-8e89-7b7808d36bd5/bd5b6c681ff20a3d/res/39b373c3-a20b-4aeb-9814-9194f3de9eca/skitch.png?resizeSmall&width=832)
+5. 
+
+
+
+
