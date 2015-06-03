@@ -14,14 +14,11 @@ On left hand side there should be a **Create Gallery Tab, Click.**
 
 [Upload, Media Library](https://www.evernote.com/shard/s602/sh/6c27cacf-e251-4aa2-85f5-3543061d5de6/e241f538c218ffe2/res/240cb722-6e25-4b08-8bdb-9fd533bf66d4/skitch.png?resizeSmall&width=832)
 
-If on **Media Library** Tab you can find your images easier by **clicking** on the **Images** tab right below the Media Library tab. After this switch tab to **Uploaded to this Post.**
+If on **Media Library** Tab you can find your images easier by **clicking** on the **Images** tab right below the 
 
+Media Library tab. After this switch tab to **Uploaded to this Post.**
 
-![](https://www.evernote.com/shard/s602/sh/9dcd8731-4771-49a1-bd35-38b193d6e291/5ddabaef7dfbc287/res/0ee53e2e-908f-4194-a8cf-18e92ac8197d/skitch.png?resizeSmall&width=832)
-
-  1. [Create Gallery Window] (https://www.evernote.com/shard/s602/sh/562403ce-b515-40b3-804c-2ce6f6ccaf85/caf5da9023494356/res/2b87bc94-87e7-48fe-8e12-31990e630e41/skitch.png?resizeSmall&width=832)
-  2. Click tab Uploaded to this Post to make it easier to find images relevant to the post/page.
-    1. ![Upload to this Post] (https://www.evernote.com/shard/s602/sh/c4c80953-8a2d-405e-b158-18c67df3e05d/feb3320cbfa63ca4/res/07d04820-d7cb-4e96-90ff-15236baadeb8/skitch.png?resizeSmall&width=832)
+[Create Gallery Window] (https://www.evernote.com/shard/s602/sh/562403ce-b515-40b3-804c-2ce6f6ccaf85/caf5da9023494356/res/2b87bc94-87e7-48fe-8e12-31990e630e41/skitch.png?resizeSmall&width=832)
 
 ## Add a Featured Image
 
