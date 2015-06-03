@@ -19,4 +19,4 @@ Example advanced usage:
 
 This will display all listings in the "Status" taxonomy, assigned to the "Active" term, limited to 10 listings, in 3 columns
 
-<iframe width="560" height="315" style="width:100%;" src="https://www.youtube.com/embed/JF1RADdr1rk" frameborder="0" allowfullscreen></iframe>
+[Video Instructions](https://www.youtube.com/embed/JF1RADdr1rk)
