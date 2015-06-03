@@ -46,6 +46,7 @@ Size - this option allows you to set the size of the gallery images based off of
 
 click **Insert Gallery**
 
+[Click Insert Gallery](https://www.evernote.com/shard/s602/sh/9c174e34-7cdf-4101-9225-672f070c305b/309c609bff3f2a2d/res/c85d4a81-3424-4e13-9b5c-ea4185099256/skitch.png?resizeSmall&width=832)
 
 
 
