@@ -4,7 +4,7 @@
 
   ![Photo Gallery Embed] (https://www.evernote.com/shard/s602/sh/41a46b57-b4f3-4f9d-afe2-6412989c4388/c63456fceef105bf/res/ae460ea2-6eff-4eec-84ac-260b3a19da30/skitch.png?resizeSmall&width=832)
 
-2. **Click Add Media** 
+2. Click on the **Add Media** button
 3. On left hand side there should be a **Create Gallery Tab, Click.**
 4. Under title at top Create Gallery, **choose to select images** from **Media Library or Click tab Upload Files.**
 5. Below these option, if user is having trouble locating right images, select box below tabs, and choose **Uploaded to this Post.** 
