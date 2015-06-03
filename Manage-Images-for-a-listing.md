@@ -12,7 +12,7 @@ On left hand side there should be a **Create Gallery Tab, Click.**
 
 **Click** on **Upload**, or **Media** Library tab at top
 
-[Upload, Media Library](https://www.evernote.com/shard/s602/sh/6c27cacf-e251-4aa2-85f5-3543061d5de6/e241f538c218ffe2/res/240cb722-6e25-4b08-8bdb-9fd533bf66d4/skitch.png?resizeSmall&width=832)
+![Upload, Media Library](https://www.evernote.com/shard/s602/sh/6c27cacf-e251-4aa2-85f5-3543061d5de6/e241f538c218ffe2/res/240cb722-6e25-4b08-8bdb-9fd533bf66d4/skitch.png?resizeSmall&width=832)
 
 If on **Media Library** Tab you can find your images easier by **clicking** on the **Images** tab right below the 
 
