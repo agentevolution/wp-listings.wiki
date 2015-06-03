@@ -1,6 +1,6 @@
 
 ## Create and Insert a Gallery
-When editing or creating a Listing in the WP Listing page scroll down until you see Photo Gallery (Use Add Media button to insert Gallery):
+When **editing or creating** a Listing in the **WP Listing page** scroll down until you see Photo Gallery (Use Add Media button to insert Gallery):
 
 You should see this(below)
 
