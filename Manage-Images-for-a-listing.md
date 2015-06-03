@@ -18,7 +18,7 @@ If on **Media Library** Tab you can find your images easier by **clicking** on t
 
 Media Library tab. After this switch tab to **Uploaded to this Post.**
 
-![Uploaded to this Post](https://www.evernote.com/shard/s602/sh/916cbc97-1732-43e6-b035-ca90119e414c/e9cd5b5e08de8a67/res/61a1df8b-e0bf-4e78-a889-e19d675c5900/skitch.png?resizeSmall&width=832)
+![Uploaded to this Post](https://www.evernote.com/shard/s602/sh/916cbc97-1732-43e6-b035-ca90119e414c/e9cd5b5e08de8a67/res/34de1fc6-2ff4-40d3-970c-5206f0db4602/skitch.png?resizeSmall&width=832)
 
 
 
@@ -64,4 +64,3 @@ Media Library tab. After this switch tab to **Uploaded to this Post.**
   2. ![Setting - Media](https://www.evernote.com/shard/s602/sh/c02f5012-b89e-462a-ad86-e01a553cf9e7/a77e5895333326fc/res/fcb0bb72-afd8-4b8b-b0b4-a12fda228671/skitch.png?resizeSmall&width=832)
 4. Page should look like this.
   1. ![Media Settings](https://www.evernote.com/shard/s602/sh/0d115a08-532b-42fd-8e89-7b7808d36bd5/bd5b6c681ff20a3d/res/39b373c3-a20b-4aeb-9814-9194f3de9eca/skitch.png?resizeSmall&width=832)
-
