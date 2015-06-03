@@ -68,13 +68,13 @@ New screen should look like this
 
 Screen prompts you to two tab options either **Upload Files or Media Library**
 
-[Upload Files or Media Library Tab](https://www.evernote.com/shard/s602/sh/066b4e44-066b-4e74-b5c1-74f734a37c61/2420d95041619dac/res/1175e8aa-f040-46d1-ab23-da8457f22466/skitch.png?resizeSmall&width=832)
+![Upload Files or Media Library Tab](https://www.evernote.com/shard/s602/sh/066b4e44-066b-4e74-b5c1-74f734a37c61/2420d95041619dac/res/1175e8aa-f040-46d1-ab23-da8457f22466/skitch.png?resizeSmall&width=832)
 
 If you already have a file uploaded use **Media Library tab**
 
 To help find Media select **Images or All Dates** Tab and specify what you are looking for.
 
-[Looking for Medial File](https://www.evernote.com/shard/s602/sh/2dde01ea-18aa-47f5-9ddd-eaa4e726164a/beac4a59d81dacf1/res/3001566c-b94c-4b65-8c27-d3ae532af1ab/skitch.png?resizeSmall&width=832)
+![Looking for Medial File](https://www.evernote.com/shard/s602/sh/2dde01ea-18aa-47f5-9ddd-eaa4e726164a/beac4a59d81dacf1/res/3001566c-b94c-4b65-8c27-d3ae532af1ab/skitch.png?resizeSmall&width=832)
 
 Edit any information on right hand side. Make sure all data inputs are relatable to image and page,post,etc.
 
