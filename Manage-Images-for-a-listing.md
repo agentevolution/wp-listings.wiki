@@ -2,7 +2,7 @@
 ## Create and Insert a Gallery
 When **editing or creating** a Listing in the **WP Listing page** scroll down until you see Photo Gallery (Use Add Media button to insert Gallery):
 
-You should see this(below)
+You should see this(below):
 
   ![Photo Gallery Embed] (https://www.evernote.com/shard/s602/sh/41a46b57-b4f3-4f9d-afe2-6412989c4388/c63456fceef105bf/res/ae460ea2-6eff-4eec-84ac-260b3a19da30/skitch.png?resizeSmall&width=832)
 
