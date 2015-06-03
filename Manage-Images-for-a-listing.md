@@ -52,13 +52,35 @@ click **Insert Gallery**
 
 ## Add a Featured Image
 
-1. On edit, or create new listing page locate Featured Image on right hand side.
-2. **Click Set featured Image**
-3. Screen prompts you to drop file in area or select file of image you want to upload. Choose option, get picture.
-4. Once file successfully is uploaded you will have option on right.
-5. Fill out **Title, and Alt Text** that is relevant to image. 
-6. Additional option to fill in is up to user. 
-7. When finished, **click Set featured image.**
+A **featured image** represent the contents, mood, or theme of a post or page
+ 
+On edit, or create new listing page locate Featured Image on right hand side. 
+
+![Featured Image](https://www.evernote.com/shard/s602/sh/e9b650a8-65ec-4bc8-945d-5b60ddd1ebb8/1da91233079b04dc/res/7aa9e92b-7194-4f0b-897c-865b33a9fef5/skitch.png?resizeSmall&width=832)
+
+Scroll down and it should appear on **right hand side**.
+
+**Click Set featured Image** You can also remove a featured if already have one that needs to be deleted or changed.
+
+New screen should look like this
+
+![Set Feature Image](https://www.evernote.com/shard/s602/sh/fdf31c72-2d8b-4b26-a39f-fd557b34609a/9b3e370d67491af3/res/c8055eda-e104-47bb-9353-2709ed70d79d/skitch.png?resizeSmall&width=832)
+
+Screen prompts you to two tab options either Upload Files or Media Library
+
+[Upload Files or Media Library Tab](https://www.evernote.com/shard/s602/sh/066b4e44-066b-4e74-b5c1-74f734a37c61/2420d95041619dac/res/1175e8aa-f040-46d1-ab23-da8457f22466/skitch.png?resizeSmall&width=832)
+
+If you already have a file uploaded use Media Library tab
+
+To help find Media select Images or All Dates Tab and specify what you are looking for.
+
+[Looking for Medial File](https://www.evernote.com/shard/s602/sh/2dde01ea-18aa-47f5-9ddd-eaa4e726164a/beac4a59d81dacf1/res/3001566c-b94c-4b65-8c27-d3ae532af1ab/skitch.png?resizeSmall&width=832)
+
+Edit any information on right hand side. Make all data imputs relatable to image and page,post,etc.
+
+Then Select Set Featured Image
+
+[Set Featured Image ](https://www.evernote.com/shard/s602/sh/2c454bcf-03db-43ca-ab33-3bb447bbb49b/83e352e7d2368c7a/res/34a40efe-e703-4f46-93dd-c54c140ad08c/skitch.png?resizeSmall&width=832)
 
 ## Update or Change a Featured Image
 
