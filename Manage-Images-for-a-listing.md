@@ -115,9 +115,9 @@ Now **click** on **"Update"** for the listings to save all your changes.
 
 There are default Options for Image sizes set on Wordpress. 
 
-You have the option to change the default thumbnail size, medium size, large size, and you also have the option to organize your photos based off of the month and year. 
+You have the option to change the default **thumbnail** size, **medium** size, **large** size, and you also have the option to organize your photos based off of the month and year. 
 
-To get to these settings on left hand side of WordPress Admin page, click Settings - Media.
+To get to these settings on left hand side of WordPress Admin page, click **Settings - Media**.
 
 ![Setting](https://www.evernote.com/shard/s602/sh/c47e1261-049e-4a2d-9d33-20eb96e66d23/2e558fcec43b65a2/res/d0c17fab-7df2-4e15-8814-8065b0c5e0af/skitch.png?resizeSmall&width=832)
 
