@@ -20,9 +20,9 @@ Media Library tab. After this switch tab to **Uploaded to this Post.**
 
 ![Uploaded to this Post](https://www.evernote.com/shard/s602/sh/916cbc97-1732-43e6-b035-ca90119e414c/e9cd5b5e08de8a67/res/34de1fc6-2ff4-40d3-970c-5206f0db4602/skitch.png?resizeSmall&width=832)
 
-Insert any data needed on the right hand side of screen, and when finished click C**reate a new Gallery**.
+Insert any data needed on the right hand side of screen, and when finished click **Create a new Gallery**.
 
-![Create a new gallery](https://www.evernote.com/l/AlroyYvXoiVLvIu2aNyy4tXaqhzHxs20omY)
+![Create a new gallery](https://www.evernote.com/shard/s602/sh/e8c98bd7-a225-4bbc-8bb6-68dcb2e2d5da/aa1cc7c6cdb4a266/res/f6af1df7-229e-429f-b5b0-c00959af7de1/skitch.png?resizeSmall&width=832)
 
 After clicked images will remain on the right hand side. 
 
