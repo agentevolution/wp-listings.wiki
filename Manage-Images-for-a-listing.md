@@ -4,7 +4,7 @@ When **editing or creating** a Listing in the **WP Listing page** scroll down un
 
 You should see this(below):
 
-  ![Photo Gallery Embed] (https://www.evernote.com/shard/s602/sh/41a46b57-b4f3-4f9d-afe2-6412989c4388/c63456fceef105bf/res/ae460ea2-6eff-4eec-84ac-260b3a19da30/skitch.png?resizeSmall&width=832)
+![Photo Gallery Embed] (https://www.evernote.com/shard/s602/sh/41a46b57-b4f3-4f9d-afe2-6412989c4388/c63456fceef105bf/res/ae460ea2-6eff-4eec-84ac-260b3a19da30/skitch.png?resizeSmall&width=832)
 
 Click on the **Add Media** button
 
@@ -28,7 +28,7 @@ After clicked images will remain on the right hand side.
 
 Look towards the right ride of images you should see **Gallery Setting**
 
-[Gallery Settings](https://www.evernote.com/shard/s602/sh/bfeb3935-0e49-4b5f-be88-52d9f0f85efe/0e960ca95e8f139c/res/def44e59-4bc9-4273-a7d5-1b1e73e4bffb/skitch.png?resizeSmall&width=832)
+![Gallery Settings](https://www.evernote.com/shard/s602/sh/bfeb3935-0e49-4b5f-be88-52d9f0f85efe/0e960ca95e8f139c/res/def44e59-4bc9-4273-a7d5-1b1e73e4bffb/skitch.png?resizeSmall&width=832)
 
 **Gallery Settings**
 
