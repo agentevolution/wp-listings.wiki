@@ -18,7 +18,9 @@ If on **Media Library** Tab you can find your images easier by **clicking** on t
 
 Media Library tab. After this switch tab to **Uploaded to this Post.**
 
-[Create Gallery Window] (https://www.evernote.com/shard/s602/sh/562403ce-b515-40b3-804c-2ce6f6ccaf85/caf5da9023494356/res/2b87bc94-87e7-48fe-8e12-31990e630e41/skitch.png?resizeSmall&width=832)
+![Uploaded to this Post](https://www.evernote.com/shard/s602/sh/916cbc97-1732-43e6-b035-ca90119e414c/e9cd5b5e08de8a67/res/61a1df8b-e0bf-4e78-a889-e19d675c5900/skitch.png?resizeSmall&width=832)
+
+
 
 ## Add a Featured Image
 
