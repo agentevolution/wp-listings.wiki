@@ -20,6 +20,33 @@ Media Library tab. After this switch tab to **Uploaded to this Post.**
 
 ![Uploaded to this Post](https://www.evernote.com/shard/s602/sh/916cbc97-1732-43e6-b035-ca90119e414c/e9cd5b5e08de8a67/res/34de1fc6-2ff4-40d3-970c-5206f0db4602/skitch.png?resizeSmall&width=832)
 
+Insert any data needed on the right hand side of screen, and when finished click C**reate a new Gallery**.
+
+![Create a new gallery](https://www.evernote.com/l/AlroyYvXoiVLvIu2aNyy4tXaqhzHxs20omY)
+
+After clicked images will remain on the right hand side. 
+
+Look towards the right ride of images you should see **Gallery Setting**
+
+[Gallery Settings](https://www.evernote.com/shard/s602/sh/bfeb3935-0e49-4b5f-be88-52d9f0f85efe/0e960ca95e8f139c/res/def44e59-4bc9-4273-a7d5-1b1e73e4bffb/skitch.png?resizeSmall&width=832)
+
+**Gallery Settings**
+
+Link to - tells where you want to direct user after clicking site. 
+
+Attachment Page - is a additional page that image will be on.
+
+Columns - How many columns do you want in your gallery. If you have 12 images 3 or 4 columns would be a good idea.
+
+Random Order - checking this box randomizes the images and where they show up in the gallery.
+
+Size - this option allows you to set the size of the gallery images based off of pre-defined sizes.
+
+**Once finished**
+
+click **Insert Gallery**
+
+
 
 
 ## Add a Featured Image
