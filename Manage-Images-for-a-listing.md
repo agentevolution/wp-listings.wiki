@@ -32,19 +32,19 @@ Look towards the right ride of images you should see **Gallery Setting**
 
 **Gallery Settings**
 
-Link to - tells where you want to direct user after clicking site. 
+_Link to_ - tells where you want to direct user after clicking site. 
 
-Attachment Page - is a additional page that image will be on.
+_Attachment Page_ - is a additional page that image will be on.
 
-Columns - How many columns do you want in your gallery. If you have 12 images 3 or 4 columns would be a good idea.
+_Columns_ - How many columns do you want in your gallery. If you have 12 images 3 or 4 columns would be a good idea.
 
-Random Order - checking this box randomizes the images and where they show up in the gallery.
+_Random Order_ - checking this box randomizes the images and where they show up in the gallery.
 
-Size - this option allows you to set the size of the gallery images based off of pre-defined sizes.
+_Size_ - this option allows you to set the size of the gallery images based off of pre-defined sizes.
 
 **Once finished**
 
-click **Insert Gallery**
+cClick **Insert Gallery**
 
 ![Click Insert Gallery](https://www.evernote.com/shard/s602/sh/9c174e34-7cdf-4101-9225-672f070c305b/309c609bff3f2a2d/res/c85d4a81-3424-4e13-9b5c-ea4185099256/skitch.png?resizeSmall&width=832)
 
@@ -105,7 +105,7 @@ Now **click** on **"Update"** for the listings to save all your changes.
 ###Tips For Good Aspect Ratios
 
 1. Some default image sized 
-  1. The two most default aspect ratios are 4:3, and 3:2. 1:1 photos ("squares"), and 16:9 ("widescreen") images are also common.
+  1. The **two most default aspect ratios are 4:3, and 3:2**. 1:1 photos ("squares"), and 16:9 ("widescreen") images are also common.
   Look at this image, and how the most common 4:3, and 16:9 aspect ratio compare.
       ![4:3 VS 16:9 Aspect Ratio Size](https://www.evernote.com/shard/s602/sh/88bc7c8c-8e11-47c0-8c50-c3ea4d5fc99a/7e50633ef4a2f623/res/20885612-557d-489b-8732-9817bc5291da/skitch.png?resizeSmall&width=832)
   2. Below are some addition option so we can see how different aspect ratios compare. Note that if your desire is to create a box like image, your best bet would be to use a 1:1 aspect ratio. However, if you want a bigger image, simply use a 1:1 ratio as a reference and change it to something like 10:10.
