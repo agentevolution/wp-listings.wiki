@@ -41,3 +41,9 @@ Single listings display the custom data automatically with no need to insert sho
 Integrates with the Genesis Agent Profiles plugin to display the listing agent(s).
 
 Single listings include a contact form for visitors to inquire about a property, or the form can be replaced with your own form plugin shortcode.
+
+[How to add a Listing](https://www.youtube.com/watch?v=uXv3-xlDsdE)
+
+[AgentPress to WP Listings](https://www.youtube.com/watch?v=E82nO0KeqJo)
+
+[How to install single listing template for WP Listings](https://www.youtube.com/watch?v=0oDu6ZBkeJg)
