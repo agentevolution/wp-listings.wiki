@@ -2,19 +2,21 @@
 ## Create and Insert a Gallery
 When **editing or creating** a Listing in the **WP Listing page** scroll down until you see Photo Gallery (Use Add Media button to insert Gallery):
 
-You should see this(below):
+You should see this (below):
 
 ![Photo Gallery Embed] (https://www.evernote.com/shard/s602/sh/41a46b57-b4f3-4f9d-afe2-6412989c4388/c63456fceef105bf/res/ae460ea2-6eff-4eec-84ac-260b3a19da30/skitch.png?resizeSmall&width=832)
 
 Click on the **Add Media** button
 
-On left hand side there should be a **Create Gallery Tab, Click.**
+On left hand side click on **Create Gallery**
 
-**Click** on **Upload**, or **Media** Library tab at top
+If the photos have already been uploaded you can choose them from the **Media Library**, by clicking on the image, a check will appear showing its been adding to the gallery. If you are uploading new images simply click on the **Upload Files** tab, and drag your images onto the upload area.
 
 ![Upload, Media Library](https://www.evernote.com/shard/s602/sh/6c27cacf-e251-4aa2-85f5-3543061d5de6/e241f538c218ffe2/res/240cb722-6e25-4b08-8bdb-9fd533bf66d4/skitch.png?resizeSmall&width=832)
 
-If on **Media Library** Tab you can find your images easier by **clicking** on the **Images** tab right below the 
+
+If on **Media Library** Tab you can see the photos just uploaded to this listing by **clicking** on the **Images** tab right below the 
+
 
 Media Library tab. After this switch tab to **Uploaded to this Post.**
 
